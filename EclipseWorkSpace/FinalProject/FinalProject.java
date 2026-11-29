@@ -161,6 +161,22 @@ class RescueCenter
 			}
 			return total;
 		}
+		// Average daily food = total daily food / number of animals (0 if empty)
+		public double calculateAverageDailyFood()
+		{
+			double total = 0;
+			double average = 0;
+
+			if (animalCount > 0)
+			{
+				for (int index = 0; index < animalCount; index++)
+				{
+					total += animals[index].getDailyFoodCups();
+				}
+				average = total / animalCount;
+			}
+			return average;
+		}
 
 		
 }//end of rescue center
