@@ -86,3 +86,15 @@ public double getWeeklyFoodAmount()
 	return dailyFoodCups * DAYS_PER_WEEK;
 }
 }//end of animal class
+
+
+class RescueCenter
+{
+	// Small allowance so decimal rounding never hides an animal equal to the average
+		private static final double TOLERANCE = 0.000001;
+
+		private String rescueName;
+		private int maxAnimals;
+		private Animal[] animals;
+		private int animalCount;	
+}//end of rescue center
