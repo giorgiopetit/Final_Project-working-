@@ -35,8 +35,24 @@ public class FinalProject {
 			this.weightPounds = weightPounds;
 			this.dailyFoodCups = dailyFoodCups;
 		}
-		
-		
+		public String getName()
+		{
+			return name;
+		}
+
+		public String getSpecies()
+		{
+			return species;
+		}
+		public double getWeightPounds()
+		{
+			return weightPounds;
+		}
+
+		public double getDailyFoodCups()
+		{
+			return dailyFoodCups;
+		}
 		
 		}//end of animal class
 	}
