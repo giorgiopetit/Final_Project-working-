@@ -53,7 +53,28 @@ public class FinalProject {
 		{
 			return dailyFoodCups;
 		}
-		
+		public String getWeightCategory()
+		{
+			String category;
+
+			if (weightPounds < MEDIUM_MIN)
+			{
+				category = "Small";
+			}
+			else if (weightPounds < LARGE_MIN)
+			{
+				category = "Medium";
+			}
+			else if (weightPounds < EXTRA_LARGE_MIN)
+			{
+				category = "Large";
+			}
+			else
+			{
+				category = "Extra Large";
+			}
+			return category;
+		}
 		}//end of animal class
 	}
 }
