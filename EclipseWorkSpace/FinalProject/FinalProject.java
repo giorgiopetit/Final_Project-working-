@@ -120,6 +120,23 @@ class RescueCenter
 		{
 			return animalCount;
 		}
-		
+		// Adds an animal if there is room; prints a message and returns false if full
+		public boolean addAnimal(Animal animal)
+		{
+			boolean added = false;
+
+			if (animalCount < maxAnimals)
+			{
+				animals[animalCount] = animal;
+				animalCount++;
+				added = true;
+			}
+			else
+			{
+				System.out.println(rescueName + " is full. Can't add " + animal.getName());
+			}
+			return added;
+		}
+
 		
 }//end of rescue center
