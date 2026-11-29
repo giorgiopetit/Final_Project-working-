@@ -96,5 +96,17 @@ class RescueCenter
 		private String rescueName;
 		private int maxAnimals;
 		private Animal[] animals;
-		private int animalCount;	
+		private int animalCount;
+		
+		// Sets the rescue name and capacity, and starts with no animals
+		public RescueCenter(String rescueName, int maxAnimals)
+		{
+			this.rescueName = rescueName;
+			this.maxAnimals = maxAnimals;
+			animals = new Animal[maxAnimals];
+			animalCount = 0;
+		}
+
+		
+		
 }//end of rescue center
