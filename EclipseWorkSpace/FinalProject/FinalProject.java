@@ -75,6 +75,12 @@ public class FinalProject {
 			}
 			return category;
 		}
+		// Weekly food = daily food * 7 days
+		public double getWeeklyFoodAmount()
+		{
+			return dailyFoodCups * DAYS_PER_WEEK;
+		}
+	
 		}//end of animal class
 	}
 }
