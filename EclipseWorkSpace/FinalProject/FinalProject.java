@@ -138,5 +138,29 @@ class RescueCenter
 			return added;
 		}
 
+		// Returns the animal at the index, or null if the index is not valid
+		public Animal getAnimalAt(int index)
+		{
+			Animal found = null;
+
+			if (index >= 0 && index < animalCount)
+			{
+				found = animals[index];
+			}
+			return found;
+		}
+
+		// Adds up the weekly food of every animal in the rescue
+		public double calculateTotalWeeklyFood()
+		{
+			double total = 0;
+
+			for (int index = 0; index < animalCount; index++)
+			{
+				total += animals[index].getWeeklyFoodAmount();
+			}
+			return total;
+		}
+
 		
 }//end of rescue center
