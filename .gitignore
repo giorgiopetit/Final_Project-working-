@@ -1,0 +1,43 @@
+#######################
+# Java + Eclipse
+#######################
+
+# Java / JVM
+*.class
+*.log
+hs_err_pid*
+replay_pid*
+
+# Keep Eclipse project files so the project imports on another computer
+!.project
+!.classpath
+!.settings/
+!.settings/org.eclipse.jdt.core.prefs
+
+# Eclipse workspace and machine-specific files
+.metadata/
+.recommenders/
+.loadpath
+.externalToolBuilders/
+*.launch
+
+# Build output and temporary files
+bin/
+out/
+target/
+tmp/
+*.tmp
+*.bak
+*.swp
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
