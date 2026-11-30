@@ -30,26 +30,30 @@ public class FinalProject {
 				{
 					System.out.println("Error: Unable to find file " + fileName);
 				}
-				// ===== TEST 2 =====
-				fileName = "rescue2.txt";
-				try
-				{
-					RescueCenter rescue = new RescueCenter("Second Chance Rescue", 3);
-					System.out.println("\nReading file: " + fileName);
-					rescueSetUp(fileName, rescue);
-					runAnalysis(rescue);
-					System.out.println("\n");
-				} catch (FileNotFoundException exception)
-				{
-					System.out.println("Error: Unable to find file " + fileName);
-				}
-
-				System.out.println("\nEnd of program");
-			}
+				
 
 	}// end of main 
 }//end of final class
+public static void rescueSetUp(String fileName, RescueCenter rescue) throws FileNotFoundException
+{
+	File inputFile = new File(fileName);
+	Scanner fileScanner = new Scanner(inputFile);
 
+	while (fileScanner.hasNext())
+	{
+		// Add code to read the values from the file
+		// Implement using lecture and Dealership Example
+		String name = fileScanner.next();
+		String species = fileScanner.next();
+		double weight = fileScanner.nextDouble();
+		double dailyFoodAmount = fileScanner.nextDouble();
+
+		Animal animal = new Animal(name, species, weight, dailyFoodAmount);
+		rescue.addAnimal(animal);
+	}
+
+	fileScanner.close();
+} // end of rescueSetUp
 
 class Animal
 {
