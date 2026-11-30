@@ -14,11 +14,40 @@ public class FinalProject {
 	 */
 	public static void main(String[] args) {
 		
+		displayProgramSummary();
+	
+		// TEST 1 
+				String fileName = "rescue1.txt";
+				try
+				{
+					RescueCenter rescue = new RescueCenter("Happy Tails Rescue", 5);
+					System.out.println("\nReading file: " + fileName);
+					rescueSetUp(fileName, rescue);
+					runAnalysis(rescue);
+					System.out.println("\nEnding Analysis for: " + rescue.getRescueName());
+					System.out.println("\n");
+				} catch (FileNotFoundException exception)
+				{
+					System.out.println("Error: Unable to find file " + fileName);
+				}
+				// ===== TEST 2 =====
+				fileName = "rescue2.txt";
+				try
+				{
+					RescueCenter rescue = new RescueCenter("Second Chance Rescue", 3);
+					System.out.println("\nReading file: " + fileName);
+					rescueSetUp(fileName, rescue);
+					runAnalysis(rescue);
+					System.out.println("\n");
+				} catch (FileNotFoundException exception)
+				{
+					System.out.println("Error: Unable to find file " + fileName);
+				}
 
-	
-	
-	
-	}// end
+				System.out.println("\nEnd of program");
+			}
+
+	}// end of main 
 }//end of final class
 
 
@@ -237,4 +266,19 @@ class RescueCenter
 				output.println("----------------------------------------");
 			}
 		}
+		// One copy of the above-average list, used for the console AND the file (DRY)
+		private void writeAnimalsAtOrAbove(PrintWriter output, double average)
+		{
+			output.println("Animals at or above the average daily food amount:");
+
+			for (int index = 0; index < animalCount; index++)
+			{
+				if (animals[index].getDailyFoodCups() >= average - TOLERANCE)
+				{
+					output.printf("%s: %.2f cups%n", animals[index].getName(),
+							animals[index].getDailyFoodCups());
+				}
+			}
+		
+	}
 }//end of rescue center
