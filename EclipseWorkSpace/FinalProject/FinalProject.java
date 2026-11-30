@@ -1,6 +1,10 @@
 /**
  * 
  */
+import java.io.File;
+import java.io.FileNotFoundException;
+import java.io.PrintWriter;
+import java.util.Scanner;
 public class FinalProject {
 
 	/**
@@ -193,5 +197,23 @@ class RescueCenter
 
 			writeAnimalsAtOrAbove(console, average);
 		}
-		
+		// Writes the animal details and food analysis to a text file
+		public void writeAnimalsToFile(String outputFileName) throws FileNotFoundException
+		{
+			PrintWriter fileOutput = new PrintWriter(outputFileName);
+			double average = calculateAverageDailyFood();
+
+			writeAnimalResults(fileOutput);
+
+			fileOutput.println("========== " + rescueName + " Food Analysis ==========");
+			fileOutput.println("Total number of animals: " + animalCount);
+			fileOutput.printf("Total weekly food required: %.2f cups%n", calculateTotalWeeklyFood());
+			fileOutput.printf("Average daily food amount: %.2f cups%n", average);
+			writeAnimalsAtOrAbove(fileOutput, average);
+			fileOutput.println("========================================");
+			fileOutput.close();
+
+			System.out.println("Results written to file: " + new File(outputFileName).getAbsolutePath());
+		}
+
 }//end of rescue center
