@@ -177,6 +177,21 @@ class RescueCenter
 			}
 			return average;
 		}
+		
+		// Shows the rescue info and every animal on the console
+		public void displayAnimalResults()
+		{
+			PrintWriter console = new PrintWriter(System.out, true);
 
+			System.out.println();
+			writeAnimalResults(console);
+		}
+		// Shows the animals that eat at or above the average on the console
+		public void displayAnimalsAtOrAboveAverageDailyFood(double average)
+		{
+			PrintWriter console = new PrintWriter(System.out, true);
+
+			writeAnimalsAtOrAbove(console, average);
+		}
 		
 }//end of rescue center
