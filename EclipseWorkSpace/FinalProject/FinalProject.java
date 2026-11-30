@@ -33,7 +33,7 @@ public class FinalProject {
 				
 
 	}// end of main 
-}//end of final class
+//end of final class
 public static void rescueSetUp(String fileName, RescueCenter rescue) throws FileNotFoundException
 {
 	File inputFile = new File(fileName);
@@ -54,6 +54,36 @@ public static void rescueSetUp(String fileName, RescueCenter rescue) throws File
 
 	fileScanner.close();
 } // end of rescueSetUp
+//================= ANALYSIS =================
+	public static void runAnalysis(RescueCenter rescue) throws FileNotFoundException
+	{
+		rescue.displayAnimalResults();
+
+		System.out.println("\n========== " + rescue.getRescueName() + " Food Analysis ==========");
+		System.out.println("Total number of animals: " + rescue.getAnimalCount());
+		System.out.printf("Total weekly food required: %.2f cups%n", rescue.calculateTotalWeeklyFood());
+
+		double average = rescue.calculateAverageDailyFood();
+		System.out.printf("Average daily food amount: %.2f cups%n", average);
+		rescue.displayAnimalsAtOrAboveAverageDailyFood(average);
+		System.out.println("========================================");
+
+		String outputFileName = rescue.getRescueName().replace(" ", "") + ".txt";
+		rescue.writeAnimalsToFile(outputFileName);
+	} // end of runAnalysis
+
+	// ================= DISPLAY =================
+	public static void displayProgramSummary()
+	{
+		System.out.println("**************************************");
+		System.out.println("Animal Rescue Center Analysis");
+		System.out.println("**************************************");
+		System.out.println("Reads animal information from a text file");
+		System.out.println("Displays each animal's weight category and weekly food");
+		System.out.println("Calculates average daily and total weekly food");
+		System.out.println("Writes rescue information and analysis to a file");
+	} // end of displayProgramSummary
+}
 
 class Animal
 {
