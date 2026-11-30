@@ -1,0 +1,49 @@
+========== Animal Happy Tails Rescue Summary ==========
+Rescue Name: Happy Tails Rescue
+Maximum number of animals: 5
+Current number of animals: 5
+
+Name: Milo
+Species: Cat
+Weight: 0.5 lbs
+Weight Category: Small
+Daily food amount: 0.20 cups
+Weekly food amount: 1.40 cups
+----------------------------------------
+Name: Penny
+Species: Dog
+Weight: 12.0 lbs
+Weight Category: Small
+Daily food amount: 0.50 cups
+Weekly food amount: 3.50 cups
+----------------------------------------
+Name: Bruno
+Species: Dog
+Weight: 48.0 lbs
+Weight Category: Medium
+Daily food amount: 1.00 cups
+Weekly food amount: 7.00 cups
+----------------------------------------
+Name: Scout
+Species: Dog
+Weight: 100.0 lbs
+Weight Category: Extra Large
+Daily food amount: 2.00 cups
+Weekly food amount: 14.00 cups
+----------------------------------------
+Name: Daisy
+Species: Cat
+Weight: 8.0 lbs
+Weight Category: Small
+Daily food amount: 1.25 cups
+Weekly food amount: 8.75 cups
+----------------------------------------
+========== Happy Tails Rescue Food Analysis ==========
+Total number of animals: 5
+Total weekly food required: 34.65 cups
+Average daily food amount: 0.99 cups
+Animals at or above the average daily food amount:
+Bruno: 1.00 cups
+Scout: 2.00 cups
+Daisy: 1.25 cups
+========================================
