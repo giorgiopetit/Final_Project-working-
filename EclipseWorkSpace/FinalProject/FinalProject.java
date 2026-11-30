@@ -215,5 +215,26 @@ class RescueCenter
 
 			System.out.println("Results written to file: " + new File(outputFileName).getAbsolutePath());
 		}
+		// One copy of the animal report layout, used for the console AND the file (DRY)
+		private void writeAnimalResults(PrintWriter output)
+		{
+			output.println("========== Animal " + rescueName + " Summary ==========");
+			output.println("Rescue Name: " + rescueName);
+			output.println("Maximum number of animals: " + maxAnimals);
+			output.println("Current number of animals: " + animalCount);
+			output.println();
 
+			for (int index = 0; index < animalCount; index++)
+			{
+				Animal animal = animals[index];
+
+				output.println("Name: " + animal.getName());
+				output.println("Species: " + animal.getSpecies());
+				output.printf("Weight: %.1f lbs%n", animal.getWeightPounds());
+				output.println("Weight Category: " + animal.getWeightCategory());
+				output.printf("Daily food amount: %.2f cups%n", animal.getDailyFoodCups());
+				output.printf("Weekly food amount: %.2f cups%n", animal.getWeeklyFoodAmount());
+				output.println("----------------------------------------");
+			}
+		}
 }//end of rescue center
